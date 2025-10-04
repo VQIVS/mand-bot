@@ -8,5 +8,5 @@ type User struct {
 	LastName string `gorm:"not null"`
 	Phone    string `gorm:"not null"`
 	Age      int    `gorm:"not null"`
-	Grade    string `gorm:"not null"` // A, B, C, D, E
+	Grade    string `gorm:"not null"`
 }
